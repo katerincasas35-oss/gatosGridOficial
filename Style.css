@@ -1,0 +1,6 @@
+.img-gato {
+    width: 100%;
+    height: 200px;      /* Ajusta si quieres más alto o más bajo */
+    object-fit: cover;  /* Recorta sin deformar */
+    border-radius: 8px;
+}
